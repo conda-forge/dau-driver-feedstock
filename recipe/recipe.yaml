@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.6.0"
+  version: "0.6.1"
 
 package:
   name: dau-driver
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/d/dau-driver/dau_driver-${{ version }}.tar.gz
-    sha256: 7ee2c2b910dcbcacf9554aa608092c9811fb005239452f9c279a997c8472a7af
+    sha256: a25be65d84772c0b49da13f0b8f1f02dad45678ab6f6c89efa80bad9081dba6c
   - url: https://raw.githubusercontent.com/wjakob/nanobind/v3.1.0/LICENSE
     sha256: f305091a4e57805870b217a28ea4b1f16610eece8457d2370f822a9696b75836
     file_name: nanobind-LICENSE
